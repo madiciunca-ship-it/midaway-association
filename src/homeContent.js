@@ -44,7 +44,7 @@ export const homeContent = {
       startingTitle: "De unde pornim",
   
       startingLead:
-        "Pornim de la un catalog de 9 titluri publicate și continuăm să construim.",
+      "Pornim de la un catalog de titluri publicate și continuăm să construim.",
   
       startingText:
         "Cărți noi sunt deja în lucru, iar fiecare poveste poate deschide un nou drum: spre o altă limbă, un alt format sau o altă comunitate.",
@@ -58,15 +58,22 @@ export const homeContent = {
       openAuthorsText:
         "Midaway pornește din propriul său catalog editorial, dar rămâne deschisă proiectelor, autorilor și vocilor care dau sens aceleiași direcții culturale.",
   
-      projectTitle: "Midaway la Gaudeamus",
-  
-      projectLabel: "Primul proiect",
-  
-      projectText:
-        "Începem de acolo de unde pornește totul pentru noi: întâlnirea dintre cărți și oameni. La Gaudeamus documentăm primele momente ale Asociației Midaway prin imagini, video, conversații și întâlniri care pot deveni puncte de plecare pentru proiecte noi.",
-  
-      projectMedia:
-        "Fotografii, secvențe video și povești de la eveniment vor fi adăugate aici.",
+        projectTitle: "Condei de Midaway",
+
+        projectLabel: "Proiect în prim-plan",
+        
+        projectSlogan: "12 luni. 6 teme. O antologie.",
+        
+        projectText:
+          "Un program de creație literară inițiat de Asociația Midaway, dedicat celor care au o poveste de spus. Șase concursuri literare, șase teme diferite și perspectiva publicării unei antologii.",
+        
+        projectEdition:
+          "Ediția I – Un Crăciun care schimbă ceva",
+        
+        projectMedia:
+          "1–21 decembrie 2026 · Participare gratuită",
+        
+        projectCta: "Descoperă concursul",
   
       modelTitle: "Cum funcționează Midaway",
   
@@ -169,7 +176,7 @@ export const homeContent = {
         startingTitle: "Where we begin",
     
         startingLead:
-          "We begin with a catalogue of 9 published titles and continue to build.",
+        "We begin with an established publishing catalogue and continue to build.",
     
         startingText:
           "New titles are already in development, and every story can open a new path: towards another language, another format, or another community.",
@@ -183,15 +190,22 @@ export const homeContent = {
         openAuthorsText:
           "Midaway begins with its own publishing catalogue while remaining open to projects, authors, and voices that align with the same cultural vision.",
     
-        projectTitle: "Midaway at Gaudeamus",
-    
-        projectLabel: "First project",
-    
-        projectText:
-          "We begin where it all starts for us: where books meet people. At Gaudeamus, we document the first moments of Midaway Association through images, video, conversations, and encounters that may become starting points for new projects.",
-    
-        projectMedia:
-          "Photographs, video clips, and stories from the event will be added here.",
+          projectTitle: "Condei de Midaway",
+
+          projectLabel: "Featured project",
+          
+          projectSlogan: "12 months. 6 themes. One anthology.",
+          
+          projectText:
+            "A creative writing programme initiated by Midaway Association for those who have a story to tell. Six literary competitions, six different themes, and the prospect of publishing an anthology.",
+          
+          projectEdition:
+            "Edition I – A Christmas That Changes Something",
+          
+          projectMedia:
+            "1–21 December 2026 · Free entry · Romanian-language submissions",
+          
+          projectCta: "Discover the competition",
     
         modelTitle: "How Midaway works",
     
