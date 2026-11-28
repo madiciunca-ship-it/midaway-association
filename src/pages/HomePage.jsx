@@ -1,4 +1,4 @@
-import { useParams } from "react-router-dom";
+import { useParams, Link } from "react-router-dom";
 import { homeContent } from "../homeContent.js";
 import "../App.css";
 import Seo from "../components/Seo.jsx";
@@ -139,20 +139,25 @@ function HomePage() {
         </section>
   
         <section className="section section-soft project-section">
-        <p className="project-label">
-    {t.projectLabel}
-  </p>
-  
+  <p className="project-label">{t.projectLabel}</p>
+
   <h2>{t.projectTitle}</h2>
-  
-          <p>
-            {t.projectText}
-          </p>
-  
-          <p className="project-media-note">
-            {t.projectMedia}
-          </p>
-        </section>
+
+  <p className="section-slogan">{t.projectSlogan}</p>
+
+  <p>{t.projectText}</p>
+
+  <h3>{t.projectEdition}</h3>
+
+  <p className="project-media-note">{t.projectMedia}</p>
+
+  <Link
+    to={`/${lang}/${lang === "ro" ? "proiecte" : "projects"}/condei-de-midaway`}
+    className="primary-button"
+  >
+    {t.projectCta}
+  </Link>
+</section>
   
         <section className="section">
           <h2>{t.modelTitle}</h2>
