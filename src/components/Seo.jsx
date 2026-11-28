@@ -14,10 +14,21 @@ function Seo({
       ? path
       : `/${path}`;
 
-    const canonicalUrl = `${baseUrl}/${lang}${cleanPath === "/" ? "" : cleanPath}`;
-
-    const roUrl = `${baseUrl}/ro${cleanPath === "/" ? "" : cleanPath}`;
-    const enUrl = `${baseUrl}/en${cleanPath === "/" ? "" : cleanPath}`;
+      const roPath = cleanPath.replace(
+        /^\/(proiecte|projects)(?=\/|$)/,
+        "/proiecte"
+      );
+      
+      const enPath = cleanPath.replace(
+        /^\/(proiecte|projects)(?=\/|$)/,
+        "/projects"
+      );
+      
+      const roUrl = `${baseUrl}/ro${roPath === "/" ? "" : roPath}`;
+      
+      const enUrl = `${baseUrl}/en${enPath === "/" ? "" : enPath}`;
+      
+      const canonicalUrl = lang === "en" ? enUrl : roUrl;
 
     document.documentElement.lang = lang;
 

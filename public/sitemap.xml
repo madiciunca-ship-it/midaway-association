@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-
-
 <urlset
   xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml"
@@ -21,65 +19,60 @@
   <url>
     <loc>https://midaway.com/ro/proiecte</loc>
     <xhtml:link rel="alternate" hreflang="ro" href="https://midaway.com/ro/proiecte" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://midaway.com/en/proiecte" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://midaway.com/en/projects" />
   </url>
 
   <url>
-    <loc>https://midaway.com/en/proiecte</loc>
+    <loc>https://midaway.com/en/projects</loc>
     <xhtml:link rel="alternate" hreflang="ro" href="https://midaway.com/ro/proiecte" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://midaway.com/en/proiecte" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://midaway.com/en/projects" />
   </url>
 
   <url>
-    <loc>https://midaway.com/ro/proiecte/gaudeamus</loc>
-    <xhtml:link rel="alternate" hreflang="ro" href="https://midaway.com/ro/proiecte/gaudeamus" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://midaway.com/en/proiecte/gaudeamus" />
+    <loc>https://midaway.com/ro/proiecte/condei-de-midaway</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://midaway.com/ro/proiecte/condei-de-midaway" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://midaway.com/en/projects/condei-de-midaway" />
   </url>
 
   <url>
-    <loc>https://midaway.com/en/proiecte/gaudeamus</loc>
-    <xhtml:link rel="alternate" hreflang="ro" href="https://midaway.com/ro/proiecte/gaudeamus" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://midaway.com/en/proiecte/gaudeamus" />
+    <loc>https://midaway.com/en/projects/condei-de-midaway</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://midaway.com/ro/proiecte/condei-de-midaway" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://midaway.com/en/projects/condei-de-midaway" />
   </url>
 
   <url>
-  <loc>https://midaway.com/ro/parteneriate</loc>
-  <xhtml:link rel="alternate" hreflang="ro" href="https://midaway.com/ro/parteneriate" />
-  <xhtml:link rel="alternate" hreflang="en" href="https://midaway.com/en/parteneriate" />
-</url>
+    <loc>https://midaway.com/ro/parteneriate</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://midaway.com/ro/parteneriate" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://midaway.com/en/parteneriate" />
+  </url>
 
-<url>
-  <loc>https://midaway.com/en/parteneriate</loc>
-  <xhtml:link rel="alternate" hreflang="ro" href="https://midaway.com/ro/parteneriate" />
-  <xhtml:link rel="alternate" hreflang="en" href="https://midaway.com/en/parteneriate" />
-</url>
+  <url>
+    <loc>https://midaway.com/en/parteneriate</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://midaway.com/ro/parteneriate" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://midaway.com/en/parteneriate" />
+  </url>
 
-<url>
-  <loc>https://midaway.com/ro/contact</loc>
-  <xhtml:link
-    rel="alternate"
-    hreflang="ro"
-    href="https://midaway.com/ro/contact"
-  />
-  <xhtml:link
-    rel="alternate"
-    hreflang="en"
-    href="https://midaway.com/en/contact"
-  />
-</url>
+  <url>
+    <loc>https://midaway.com/ro/contact</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://midaway.com/ro/contact" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://midaway.com/en/contact" />
+  </url>
 
-<url>
-  <loc>https://midaway.com/en/contact</loc>
-  <xhtml:link
-    rel="alternate"
-    hreflang="ro"
-    href="https://midaway.com/ro/contact"
-  />
-  <xhtml:link
-    rel="alternate"
-    hreflang="en"
-    href="https://midaway.com/en/contact"
-  />
-</url>
+  <url>
+    <loc>https://midaway.com/en/contact</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://midaway.com/ro/contact" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://midaway.com/en/contact" />
+  </url>
 
+  <url>
+    <loc>https://midaway.com/ro/sustine</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://midaway.com/ro/sustine" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://midaway.com/en/sustine" />
+  </url>
+
+  <url>
+    <loc>https://midaway.com/en/sustine</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://midaway.com/ro/sustine" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://midaway.com/en/sustine" />
+  </url>
 </urlset>

@@ -14,10 +14,20 @@ function Header() {
 
   function changeLanguage(nextLang) {
     const parts = location.pathname.split("/");
-
+  
     parts[1] = nextLang;
-
-    navigate(parts.join("/") || `/${nextLang}`);
+  
+    if (parts[2] === "proiecte" || parts[2] === "projects") {
+      parts[2] = nextLang === "ro" ? "proiecte" : "projects";
+    }
+  
+    setMenuOpen(false);
+  
+    navigate({
+      pathname: parts.join("/") || `/${nextLang}`,
+      search: location.search,
+      hash: location.hash,
+    });
   }
 
   return (
@@ -47,7 +57,7 @@ function Header() {
             {lang === "ro" ? "Acasă" : "Home"}
           </a>
 
-          <a href={`/${lang}/proiecte`}>
+          <a href={`/${lang}/${lang === "ro" ? "proiecte" : "projects"}`}>
             {lang === "ro" ? "Proiecte" : "Projects"}
           </a>
 
@@ -112,9 +122,9 @@ function Header() {
           </a>
 
           <a
-            href={`/${lang}/proiecte`}
-            onClick={() => setMenuOpen(false)}
-          >
+  href={`/${lang}/${lang === "ro" ? "proiecte" : "projects"}`}
+  onClick={() => setMenuOpen(false)}
+>
             {lang === "ro" ? "Proiecte" : "Projects"}
           </a>
 

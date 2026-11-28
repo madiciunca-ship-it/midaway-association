@@ -1,0 +1,204 @@
+/* CONDEI DE MIDAWAY */
+
+.condei-intro {
+    padding-top: 70px;
+    padding-bottom: 60px;
+  }
+  
+  .condei-intro p.section-slogan {
+    margin-top: 22px;
+    margin-bottom: 28px;
+  }
+  
+  .condei-intro .page-intro {
+    margin-bottom: 20px;
+  }
+  
+  /* EDITIA CURENTĂ */
+  
+  .condei-edition {
+    padding: 60px 45px;
+  }
+  
+  .condei-edition-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    align-items: center;
+    gap: 50px;
+  }
+  
+  .condei-poster-wrap {
+    width: 100%;
+  }
+  
+  .condei-poster {
+    display: block;
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 12px;
+    box-shadow: 0 18px 45px rgba(43, 37, 34, 0.12);
+  }
+  
+  .condei-edition-content h2 {
+    color: var(--midaway-burgundy);
+    font-size: clamp(32px, 4vw, 48px);
+  }
+  
+  .condei-edition-content p + p {
+    margin-top: 18px;
+  }
+  
+  .condei-edition-content .condei-dates {
+    color: var(--midaway-teal);
+    font-weight: 700;
+    margin-bottom: 24px;
+  }
+  
+  .condei-edition-content .condei-free-entry {
+    color: var(--midaway-burgundy);
+    font-weight: 700;
+    margin: 25px auto;
+  }
+  
+  /* INDICATORI */
+  
+  .condei-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 28px;
+  }
+  
+  .condei-stat {
+    padding: 18px 8px;
+    border-top: 1px solid var(--midaway-line);
+  }
+  
+  .condei-stat strong {
+    display: block;
+    color: var(--midaway-burgundy);
+    font-family: Georgia, serif;
+    font-size: 34px;
+    font-weight: 400;
+  }
+  
+  .condei-stat span {
+    display: block;
+    margin-top: 8px;
+    font-size: 14px;
+    color: var(--midaway-muted);
+  }
+  
+  /* CONDIȚII */
+  
+  .condei-requirements {
+    max-width: 740px;
+    margin: 30px auto;
+    padding-left: 25px;
+    text-align: left;
+    font-size: 18px;
+    line-height: 1.8;
+    color: var(--midaway-muted);
+  }
+  
+  .condei-requirements li {
+    margin-bottom: 12px;
+  }
+  
+  .condei-requirements li::marker {
+    color: var(--midaway-teal);
+  }
+  
+  /* DOCUMENTE */
+  
+  .condei-registration {
+    scroll-margin-top: 120px;
+  }
+  
+  .condei-registration p + p {
+    margin-top: 18px;
+  }
+  
+  .condei-registration h3 {
+    margin-top: 42px;
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: 400;
+  }
+  
+  .condei-registration p a {
+    color: var(--midaway-teal);
+    overflow-wrap: anywhere;
+  }
+  
+  .condei-documents {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    max-width: 760px;
+    margin: 30px auto 0;
+  }
+  
+  .condei-document-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 18px;
+    border: 1px solid var(--midaway-line);
+    border-radius: 12px;
+    background: var(--midaway-white);
+    color: var(--midaway-burgundy);
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.2s ease, color 0.2s ease;
+  }
+  
+  .condei-document-link:hover {
+    background: var(--midaway-teal);
+    color: white;
+  }
+  
+  /* MOBILE */
+  
+  @media (max-width: 760px) {
+  
+    .condei-intro {
+      padding-top: 50px;
+      padding-bottom: 40px;
+    }
+  
+    .condei-edition {
+      padding: 32px 20px 45px;
+    }
+  
+    .condei-edition-grid {
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+  
+    .condei-poster {
+      max-width: 360px;
+    }
+  
+    .condei-stats {
+      gap: 8px;
+    }
+  
+    .condei-stat strong {
+      font-size: 28px;
+    }
+  
+    .condei-stat span {
+      font-size: 12px;
+    }
+  
+    .condei-documents {
+      grid-template-columns: 1fr;
+    }
+  
+    .condei-requirements {
+      font-size: 16px;
+    }
+  }
