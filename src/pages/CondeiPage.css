@@ -202,3 +202,69 @@
       font-size: 16px;
     }
   }
+
+  /* CRONOMETRU CONCURS */
+
+.condei-countdown {
+  margin: 24px auto 30px;
+  max-width: 440px;
+  padding: 20px 14px;
+  background: var(--midaway-white);
+  border: 1px solid var(--midaway-line);
+  border-radius: 16px;
+}
+
+.condei-countdown .countdown-title {
+  color: var(--midaway-teal);
+  font-weight: 700;
+  font-size: 17px;
+  margin-bottom: 18px;
+}
+
+.countdown-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.countdown-unit {
+  padding: 12px 4px;
+  background: var(--midaway-cream);
+  border-radius: 10px;
+}
+
+.countdown-unit strong {
+  display: block;
+  color: var(--midaway-burgundy);
+  font-family: Georgia, serif;
+  font-size: clamp(24px, 4vw, 34px);
+  font-variant-numeric: tabular-nums;
+}
+
+.countdown-unit span {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--midaway-muted);
+}
+
+.countdown-timezone {
+  display: block;
+  margin-top: 14px;
+  font-size: 12px;
+  color: var(--midaway-muted);
+}
+
+.countdown-closed {
+  border-color: var(--midaway-burgundy);
+}
+
+.countdown-closed strong {
+  color: var(--midaway-burgundy);
+  font-size: 22px;
+}
+
+.countdown-closed p {
+  margin-top: 10px;
+  font-size: 15px;
+}

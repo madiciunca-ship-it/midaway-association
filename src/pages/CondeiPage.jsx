@@ -1,6 +1,7 @@
 import { useParams, Link } from "react-router-dom";
 import Seo from "../components/Seo.jsx";
 import "./CondeiPage.css";
+import ContestCountdown from "../components/ContestCountdown.jsx";
 
 const condeiContent = {
   ro: {
@@ -209,6 +210,12 @@ const documentFiles = [
   "informare-gdpr.pdf",
 ];
 
+const currentEdition = {
+  opensAt: "2026-12-01T00:00:00+02:00",
+  closesAt: "2026-12-22T00:00:00+02:00",
+  closedEarly: false,
+};
+
 function CondeiPage() {
   const { lang = "ro" } = useParams();
   const t = condeiContent[lang] || condeiContent.ro;
@@ -263,6 +270,10 @@ function CondeiPage() {
 
             <p className="condei-dates">{t.dates}</p>
 
+            <ContestCountdown
+  lang={lang}
+  {...currentEdition}
+/>
             <p>{t.themeText}</p>
             <p>{t.themeSecond}</p>
 
