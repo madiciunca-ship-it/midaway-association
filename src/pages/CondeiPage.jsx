@@ -28,9 +28,9 @@ const condeiContent = {
     freeEntry: "Participare gratuită",
 
     stats: [
-      { value: "30", label: "Lucrări eligibile" },
-      { value: "3", label: "Laureați maximum" },
-      { value: "9", label: "Cărți oferite ca premii" },
+      { value: "30", label: "Lucrări eligibile (max.)" },
+      { value: "3", label: "Laureați (max.)" },
+      { value: "9", label: "Cărți oferite ca premii (max.)" },
     ],
 
     requirementsTitle: "Condiții de participare",
@@ -38,18 +38,17 @@ const condeiContent = {
     requirements: [
       "Vârsta minimă: 18 ani.",
       "Limba română, cu diacritice.",
-      "Proză scurtă: ficțiune sau nonficțiune narativă.",
-      "Între 1.500 și 3.000 de cuvinte.",
-      "O singură lucrare originală și nepublicată per participant.",
-      "Document DOCX, Times New Roman, 12 puncte, spațiere 1,5.",
+      "Proză scurtă: ficțiune (inclusiv fantastică) sau nonficțiune narativă.",
+      "Între 1.500 și 3.000 de cuvinte, fără a include titlul și numele autorului.",
+      "O singură lucrare originală și nepublicată per participant, în fiecare ediție.",
+      "Document DOCX, Times New Roman, 12 puncte, spațiere între rânduri 1,5.",
       "Manuscrisul trebuie să conțină titlul, numele autorului și textul creației.",
     ],
 
     aiTitle: "Creativitate și inteligență artificială",
 
     aiText:
-      "Utilizarea inteligenței artificiale în procesul creativ este permisă în condițiile prevăzute de regulament. Autorii care folosesc AI pentru dezvoltarea textului vor transmite atât versiunea originală, cât și versiunea finală.",
-
+    "Utilizarea inteligenței artificiale în procesul creativ este permisă în condițiile prevăzute de regulament. Autorii care folosesc AI pentru dezvoltarea textului vor transmite versiunea inițială, redactată fără conținut generat de AI, versiunea finală și o scurtă descriere a modului în care au utilizat aceste instrumente. Utilizarea lor exclusiv pentru corectură ortografică, gramaticală sau de punctuație nu impune transmiterea versiunii inițiale.",
     evaluationTitle: "Evaluarea lucrărilor",
 
     evaluationText:
@@ -61,12 +60,12 @@ const condeiContent = {
       "Fiecare laureat va primi trei cărți la alegere dintre titlurile disponibile în colecția Editurii Midaway și o diplomă digitală. Premiile vor fi acordate fără ierarhizarea laureaților.",
 
     shippingText:
-      "Expedierea cărților tipărite este gratuită la o adresă din România. Laureații din străinătate pot opta pentru cărți în format PDF sau EPUB.",
+    "Expedierea cărților tipărite este gratuită la o adresă din România. Laureații din străinătate pot opta pentru livrarea la o adresă desemnată din România sau pentru cărți în format PDF sau EPUB.",
 
     registrationTitle: "Cum te înscrii?",
 
     registrationText:
-      "Descarcă formularul de înscriere, completează-l și trimite-l împreună cu manuscrisul la adresa de e-mail indicată mai jos.",
+    "Descarcă formularul de înscriere, completează-l și trimite-l împreună cu manuscrisul și, după caz, documentele suplimentare prevăzute de regulament. Dacă lucrarea este eligibilă, vei primi confirmarea înscrierii prin e-mail.",
 
     deadline:
       "Înscrierile se încheie pe 21 decembrie 2026, la ora 23:59, ora României, sau la atingerea limitei de 30 de lucrări eligibile.",
@@ -104,12 +103,12 @@ const condeiContent = {
   },
 
   en: {
-    label: "A cultural project by Midaway Association",
+    label: "A cultural project by the Midaway Association",
     title: "Condei de Midaway",
     slogan: "12 months. 6 themes. One anthology.",
 
     intro:
-      "A creative writing programme for everyone with a story to tell, regardless of their literary experience.",
+    "A creative writing programme for anyone with a story to tell, regardless of their writing experience.",
 
     programmeText:
       "Over twelve months, we aim to organise six literary competitions, each with a different theme, and publish an anthology featuring a selection of the submitted works.",
@@ -127,9 +126,9 @@ const condeiContent = {
     freeEntry: "Free entry",
 
     stats: [
-      { value: "30", label: "Eligible submissions" },
-      { value: "3", label: "Maximum winners" },
-      { value: "9", label: "Books awarded as prizes" },
+      { value: "30", label: "Eligible submissions (max.)" },
+      { value: "3", label: "Winners (max.)" },
+      { value: "9", label: "Books awarded as prizes (max.)" },
     ],
 
     requirementsTitle: "Entry requirements",
@@ -137,9 +136,9 @@ const condeiContent = {
     requirements: [
       "Minimum age: 18.",
       "Submissions must be written in Romanian, with diacritics.",
-      "Short prose: fiction or narrative non-fiction.",
-      "Between 1,500 and 3,000 words.",
-      "One original, previously unpublished work per participant.",
+      "Short prose: fiction (including fantasy) or narrative non-fiction.",
+      "Between 1,500 and 3,000 words, excluding the title and the author's name.",
+      "One original, previously unpublished work per participant in each edition.",
       "DOCX format, Times New Roman, 12 pt, 1.5 line spacing.",
       "The manuscript must include the title, author's name and main text.",
     ],
@@ -147,25 +146,24 @@ const condeiContent = {
     aiTitle: "Creativity and artificial intelligence",
 
     aiText:
-      "The use of artificial intelligence in the creative process is permitted under the competition rules. Authors using AI to develop their work must submit both the original and final versions.",
-
+    "The use of artificial intelligence in the creative process is permitted under the competition rules. Authors who use AI to develop their work must submit their initial draft, written without AI-generated content, the final version and a brief explanation of how they used these tools. If AI is used solely to correct spelling, grammar or punctuation, the initial draft is not required.",
     evaluationTitle: "Evaluation",
 
     evaluationText:
-      "All eligible submissions will be personally read and evaluated by Mida Malena, author and founder of Midaway Association. Selection is based on literary merit, without public voting.",
+    "Mida Malena, author and founder of the Midaway Association, will personally read and assess all eligible submissions. Selection is based on literary merit, without public voting.",
 
     prizesTitle: "Prizes",
 
     prizesText:
-      "Each winner will receive three books of their choice from the available Midaway Publishing House collection and a digital certificate. Winners will not be ranked.",
+    "Each winner will receive three books of their choice from the titles available from Midaway Publishing House, along with a digital certificate. Winners will not be ranked.",
 
     shippingText:
-      "Printed books are delivered free of charge to an address in Romania. International winners may choose digital editions in PDF or EPUB format.",
+    "Printed books are delivered free of charge to an address in Romania. Winners living abroad may have their books delivered to a designated address in Romania or choose digital editions in PDF or EPUB format.",
 
     registrationTitle: "How to enter",
 
     registrationText:
-      "Download and complete the registration form, then send it together with your manuscript to the email address below.",
+    "Download and complete the registration form, then email it along with your manuscript and any additional documents required under the competition rules. If your entry is eligible, you will receive confirmation by email.",
 
     deadline:
       "Submissions close on 21 December 2026 at 23:59 Romanian time, or earlier if the limit of 30 eligible submissions is reached.",
@@ -191,7 +189,7 @@ const condeiContent = {
     anthologyTitle: "The Condei de Midaway anthology",
 
     anthologyText:
-      "Editorial selection for the anthology is independent of the competition prizes. Authors retain their rights, and publication will only take place with their agreement, under a separate publishing contract, without publication fees.",
+    "Winning a prize is neither a requirement nor a guarantee of inclusion in the anthology. Authors retain the rights to their work. Any publication will require their agreement and a separate publishing contract, with no publication fees charged to authors.",
 
     partnersTitle: "Publishing partner",
 
@@ -368,7 +366,9 @@ function CondeiPage() {
 
       <section className="section section-soft">
         <p className="project-label">{t.partnersTitle}</p>
-        <h2>Editura Midaway</h2>
+        <h2>
+  {lang === "ro" ? "Editura Midaway" : "Midaway Publishing House"}
+</h2>
 
         <p>{t.partnersText}</p>
       </section>

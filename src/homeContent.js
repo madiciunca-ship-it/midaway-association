@@ -197,7 +197,7 @@ export const homeContent = {
           projectSlogan: "12 months. 6 themes. One anthology.",
           
           projectText:
-            "A creative writing programme initiated by Midaway Association for those who have a story to tell. Six literary competitions, six different themes, and the prospect of publishing an anthology.",
+          "A creative writing programme run by the Midaway Association for anyone with a story to tell. Through six themed competitions, we aim to bring selected stories together in an anthology.",
           
           projectEdition:
             "Edition I – A Christmas That Changes Something",
