@@ -52,7 +52,7 @@ const condeiContent = {
     evaluationTitle: "Evaluarea lucrărilor",
 
     evaluationText:
-      "Toate lucrările eligibile vor fi citite și evaluate personal de Mida Malena, autoare și fondatoare a Asociației Midaway. Selecția se va realiza pe baza valorii literare a creațiilor, fără voturi publice.",
+    "Toate lucrările eligibile vor fi citite și evaluate personal de Mida Malena, autoare, fondatoare și președintă a Asociației Midaway. Selecția se va realiza pe baza valorii literare a creațiilor, fără voturi publice.",
 
     prizesTitle: "Premii",
 
@@ -150,7 +150,7 @@ const condeiContent = {
     evaluationTitle: "Evaluation",
 
     evaluationText:
-    "Mida Malena, author and founder of the Midaway Association, will personally read and assess all eligible submissions. Selection is based on literary merit, without public voting.",
+    "Mida Malena, author, founder and president of the Midaway Association, will personally read and assess all eligible submissions. Selection is based on literary merit, without public voting.",
 
     prizesTitle: "Prizes",
 
