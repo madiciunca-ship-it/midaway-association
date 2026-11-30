@@ -12,6 +12,7 @@ import CondeiPage from "./pages/CondeiPage.jsx";
 import PartnershipsPage from "./pages/PartnershipsPage.jsx";
 import ContactPage from "./pages/ContactPage.jsx";
 import SupportPage from "./pages/SupportPage.jsx";
+import PrivacyPage from "./pages/PrivacyPage.jsx";
 
 function App() {
   return (
@@ -41,7 +42,8 @@ function App() {
           />
 
           <Route path="contact" element={<ContactPage />} />
-
+          <Route path="privacy" element={<PrivacyPage />} />
+          
           <Route path="sustine" element={<SupportPage />} />
         </Route>
       </Routes>

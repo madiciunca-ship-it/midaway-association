@@ -1,4 +1,4 @@
-import { useParams } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 
 function Footer() {
   const { lang = "ro" } = useParams();
@@ -10,7 +10,15 @@ function Footer() {
       </div>
 
       <div>
-        {lang === "ro" ? "Contact:" : "Contact:"}{" "}
+        <Link to={`/${lang}/privacy`}>
+          {lang === "ro"
+            ? "Confidențialitate și cookie-uri"
+            : "Privacy and cookies"}
+        </Link>
+      </div>
+
+      <div>
+        Contact:{" "}
         <a href="mailto:office@midaway.ro">
           office@midaway.ro
         </a>

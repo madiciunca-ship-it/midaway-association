@@ -2010,3 +2010,77 @@ margin: 0 auto 14px;
     font-size: 0.72rem;
   }
 }
+
+.analytics-banner {
+  position: fixed;
+  bottom: 24px;
+  left: 24px;
+  right: 24px;
+  max-width: 680px;
+  padding: 24px;
+  background: #fcf8f0;
+  border: 1px solid #e5d8ca;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  z-index: 9999;
+}
+
+.analytics-banner p {
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0 0 16px;
+}
+
+.analytics-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.analytics-buttons button {
+  padding: 10px 24px;
+  border: none;
+  border-radius: 24px;
+  background: #25998e;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.analytics-settings {
+  position: fixed;
+  bottom: 16px;
+  left: 16px;
+  padding: 8px 14px;
+  border: 1px solid #e5d8ca;
+  border-radius: 20px;
+  background: #fcf8f0;
+  color: #756b64;
+  font-size: 12px;
+  cursor: pointer;
+  z-index: 999;
+}
+
+.privacy-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.privacy-page article {
+  margin: 36px 0;
+}
+
+.privacy-page article h2 {
+  font-size: 28px;
+  margin-bottom: 14px;
+  text-align: left;
+}
+
+.privacy-page p {
+  line-height: 1.8;
+}
+
+.analytics-banner a {
+  color: #258f85;
+  text-decoration: underline;
+}
