@@ -29,7 +29,7 @@ const privacyContent = {
       },
       {
         title: "Destinatarii și păstrarea datelor",
-        text: "Datele pot fi prelucrate de furnizorii serviciilor de găzduire, e-mail și analiză statistică, în măsura necesară furnizării acestor servicii. Eventualele transferuri internaționale sunt supuse garanțiilor aplicabile conform GDPR. Păstrăm datele numai atât timp cât este necesar scopurilor pentru care sunt prelucrate, ținând cont de setările serviciilor utilizate și de obligațiile legale."
+        text: "Datele pot fi prelucrate de furnizorii serviciilor de găzduire, e-mail și analiză statistică, în măsura necesară furnizării acestor servicii. Eventualele transferuri internaționale sunt supuse garanțiilor aplicabile conform GDPR. Păstrăm datele numai atât timp cât este necesar scopurilor pentru care sunt prelucrate, ținând cont de setările serviciilor utilizate și de obligațiile legale. Datele individuale privind utilizatorii și evenimentele din Google Analytics sunt configurate pentru o perioadă de păstrare de două luni."
       },
       {
         title: "Drepturile tale",
@@ -70,7 +70,7 @@ const privacyContent = {
       },
       {
         title: "Recipients and data retention",
-        text: "Data may be processed by hosting, email and analytics service providers as necessary to provide their services. International data transfers are subject to applicable GDPR safeguards. We retain data only for as long as necessary for its intended purposes, taking into account service settings and legal obligations."
+        text: "Data may be processed by hosting, email and analytics service providers as necessary to provide their services. International data transfers are subject to applicable GDPR safeguards. We retain data only for as long as necessary for its intended purposes, taking into account service settings and legal obligations. User-level and event-level data in Google Analytics are configured for a retention period of two months."
       },
       {
         title: "Your rights",
