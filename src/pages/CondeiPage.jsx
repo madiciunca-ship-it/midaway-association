@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import Seo from "../components/Seo.jsx";
 import "./CondeiPage.css";
@@ -214,9 +215,33 @@ const currentEdition = {
   closedEarly: false,
 };
 
+// Ediția I — publică lista în site doar în ziua anunțului.
+// Pentru fiecare laureat, adaugă un rând fără //, în ordine alfabetică.
+// Folosește numele public sau pseudonimul ales de autor.
+const laureati = [
+  // { autor: "Nume sau pseudonim", titlu: "Titlul poveștii" },
+  // { autor: "Nume sau pseudonim", titlu: "Titlul poveștii" },
+  // { autor: "Nume sau pseudonim", titlu: "Titlul poveștii" },
+];
+
+function isClosed() {
+  return currentEdition.closedEarly || Date.now() >= Date.parse(currentEdition.closesAt);
+}
+
 function CondeiPage() {
+  const [closed, setClosed] = useState(isClosed);
+  useEffect(() => {
+    if (closed) return;
+    const timer = setInterval(() => {
+      if (isClosed()) setClosed(true);
+    }, 1000);
+    return () => clearInterval(timer);
+  }, [closed]);
   const { lang = "ro" } = useParams();
   const t = condeiContent[lang] || condeiContent.ro;
+
+  const published = closed && laureati.length > 0;
+  const en = lang === "en";
 
   const projectsPath =
     lang === "en" ? "projects" : "proiecte";
@@ -225,7 +250,7 @@ function CondeiPage() {
     <>
       <Seo
         lang={lang}
-        path={`/${projectsPath}/condei-de-midaway`}
+        path={"/" + projectsPath + "/condei-de-midaway"}
         title={
           lang === "en"
             ? "Condei de Midaway | Literary Competition"
@@ -268,10 +293,48 @@ function CondeiPage() {
 
             <p className="condei-dates">{t.dates}</p>
 
-            <ContestCountdown
-  lang={lang}
-  {...currentEdition}
-/>
+            {published ? (
+              <section
+                id="rezultate"
+                aria-labelledby="laureati-title"
+                style={{
+                  background: "#fff",
+                  border: "1px solid #e5e1d9",
+                  borderRadius: "20px",
+                  padding: "clamp(16px, 4vw, 32px)",
+                  textAlign: "center",
+                  overflowWrap: "anywhere",
+                  scrollMarginTop: "8rem",
+                }}
+              >
+                <h3 id="laureati-title" style={{ color: "#86303b" }}>
+                  {en ? "First edition winners" : "Laureații ediției I"}
+                </h3>
+                <ul style={{ listStyle: "none", padding: 0, margin: "1rem 0" }}>
+                  {laureati.map(({ autor, titlu }) => (
+                    <li key={autor + "|" + titlu} style={{ padding: "0.65rem 0" }}>
+                      <strong style={{ color: "#176b61" }}>{autor}</strong>
+                      <br />
+                      <em>{en ? "“" + titlu + "”" : "„" + titlu + "”"}</em>
+                    </li>
+                  ))}
+                </ul>
+                {laureati.length > 1 && (
+                  <small>
+                    {en
+                      ? "Listed alphabetically, without ranking."
+                      : "În ordine alfabetică, fără ierarhizare."}
+                  </small>
+                )}
+              </section>
+            ) : closed ? (
+              <div id="rezultate" style={{ scrollMarginTop: "8rem" }}>
+                <h3>{en ? "Entries are closed" : "Înscrierile s-au încheiat"}</h3>
+                <p>{t.resultsText}</p>
+              </div>
+            ) : (
+              <ContestCountdown lang={lang} {...currentEdition} />
+            )}
             <p>{t.themeText}</p>
             <p>{t.themeSecond}</p>
 
@@ -286,9 +349,11 @@ function CondeiPage() {
               ))}
             </div>
 
-            <a href="#inscriere" className="primary-button">
-              {t.registrationTitle}
-            </a>
+            {!closed && (
+              <a href="#inscriere" className="primary-button">
+                {t.registrationTitle}
+              </a>
+            )}
           </div>
 
         </div>
@@ -321,22 +386,26 @@ function CondeiPage() {
       </section>
 
       <section id="inscriere" className="section condei-registration">
-        <h2>{t.registrationTitle}</h2>
+        {!closed && (
+          <>
+            <h2>{t.registrationTitle}</h2>
 
-        <p>{t.registrationText}</p>
+            <p>{t.registrationText}</p>
 
-        <p>
-          <strong>{t.emailLabel}:</strong>{" "}
-          <a href="mailto:office@midaway.ro">
-            office@midaway.ro
-          </a>
-        </p>
+            <p>
+              <strong>{t.emailLabel}:</strong>{" "}
+              <a href="mailto:office@midaway.ro">
+                office@midaway.ro
+              </a>
+            </p>
 
-        <p>
-          <strong>{t.subjectLabel}:</strong> {t.subject}
-        </p>
+            <p>
+              <strong>{t.subjectLabel}:</strong> {t.subject}
+            </p>
 
-        <p>{t.deadline}</p>
+            <p>{t.deadline}</p>
+          </>
+        )}
 
         <h3>{t.documentsTitle}</h3>
 
@@ -344,7 +413,7 @@ function CondeiPage() {
           {documentFiles.map((file, index) => (
             <a
               key={file}
-              href={`/condei/${file}`}
+              href={"/condei/" + file}
               download
               className="condei-document-link"
             >
@@ -354,10 +423,12 @@ function CondeiPage() {
         </div>
       </section>
 
-      <section className="section section-soft" id="rezultate">
-        <h2>{t.resultsTitle}</h2>
-        <p>{t.resultsText}</p>
-      </section>
+      {!closed && (
+        <section className="section section-soft" id="rezultate">
+          <h2>{t.resultsTitle}</h2>
+          <p>{t.resultsText}</p>
+        </section>
+      )}
 
       <section className="section">
         <h2>{t.anthologyTitle}</h2>
@@ -375,7 +446,7 @@ function CondeiPage() {
 
       <section className="section">
         <Link
-          to={`/${lang}/${projectsPath}`}
+          to={"/" + lang + "/" + projectsPath}
           className="primary-button"
         >
           {t.back}
