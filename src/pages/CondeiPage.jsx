@@ -218,11 +218,11 @@ const currentEdition = {
 // Ediția I — publică lista în site doar în ziua anunțului.
 // Pentru fiecare laureat, adaugă un rând fără //, în ordine alfabetică.
 // Folosește numele public sau pseudonimul ales de autor.
-const laureati = [
-  // { autor: "Nume sau pseudonim", titlu: "Titlul poveștii" },
-  // { autor: "Nume sau pseudonim", titlu: "Titlul poveștii" },
-  // { autor: "Nume sau pseudonim", titlu: "Titlul poveștii" },
-];
+const diplome = [];
+
+const laureati = diplome
+  .filter(d => d.autor.trim() && d.titlu.trim() && d.serie.trim())
+  .sort((a, b) => a.autor.localeCompare(b.autor, "ro"));
 
 function isClosed() {
   return currentEdition.closedEarly || Date.now() >= Date.parse(currentEdition.closesAt);
@@ -311,13 +311,38 @@ function CondeiPage() {
                   {en ? "First edition winners" : "Laureații ediției I"}
                 </h3>
                 <ul style={{ listStyle: "none", padding: 0, margin: "1rem 0" }}>
-                  {laureati.map(({ autor, titlu }) => (
-                    <li key={autor + "|" + titlu} style={{ padding: "0.65rem 0" }}>
-                      <strong style={{ color: "#176b61" }}>{autor}</strong>
-                      <br />
-                      <em>{en ? "“" + titlu + "”" : "„" + titlu + "”"}</em>
-                    </li>
-                  ))}
+                {laureati.map(({ autor, titlu, serie }) => (
+  <li
+    key={serie}
+    id={serie}
+    style={{
+      padding: "0.65rem 0",
+      scrollMarginTop: "8rem"
+    }}
+  >
+    <strong style={{ color: "#176b61" }}>
+      {autor}
+    </strong>
+
+    <br />
+
+    <em>
+      {en ? "“" + titlu + "”" : "„" + titlu + "”"}
+    </em>
+
+    <br />
+
+    <small
+      style={{
+        color: "#86570e",
+        fontFamily: "Arial, sans-serif"
+      }}
+    >
+      {en ? "Certificate ID " : "Seria diplomei "}
+      {serie}
+    </small>
+  </li>
+))}
                 </ul>
                 {laureati.length > 1 && (
                   <small>
