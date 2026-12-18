@@ -221,7 +221,7 @@ const currentEdition = {
 const diplome = [];
 
 const laureati = diplome
-  .filter(d => d.autor.trim() && d.titlu.trim() && d.serie.trim())
+  .filter(d => d.autor.trim() && d.titlu.trim())
   .sort((a, b) => a.autor.localeCompare(b.autor, "ro"));
 
 function isClosed() {
@@ -311,10 +311,9 @@ function CondeiPage() {
                   {en ? "First edition winners" : "Laureații ediției I"}
                 </h3>
                 <ul style={{ listStyle: "none", padding: 0, margin: "1rem 0" }}>
-                {laureati.map(({ autor, titlu, serie }) => (
+                {laureati.map(({ autor, titlu }) => (
   <li
-    key={serie}
-    id={serie}
+    key={autor + "|" + titlu}
     style={{
       padding: "0.65rem 0",
       scrollMarginTop: "8rem"
@@ -329,18 +328,6 @@ function CondeiPage() {
     <em>
       {en ? "“" + titlu + "”" : "„" + titlu + "”"}
     </em>
-
-    <br />
-
-    <small
-      style={{
-        color: "#86570e",
-        fontFamily: "Arial, sans-serif"
-      }}
-    >
-      {en ? "Certificate ID " : "Seria diplomei "}
-      {serie}
-    </small>
   </li>
 ))}
                 </ul>
