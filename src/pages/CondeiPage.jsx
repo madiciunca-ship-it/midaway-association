@@ -216,9 +216,13 @@ const currentEdition = {
 };
 
 // Ediția I — publică lista în site doar în ziua anunțului.
-// Pentru fiecare laureat, adaugă un rând fără //, în ordine alfabetică.
+// Pentru fiecare laureat, adaugă un rând fără //,
 // Folosește numele public sau pseudonimul ales de autor.
-const diplome = [];
+const diplome = [
+  { autor: "A. Andreas", titlu: "Primul Crăciun cu Moșul" },
+  { autor: "Eliana Castor", titlu: "Gară pentru toți" },
+  { autor: "Andreea Hodicsek", titlu: "Bucurie, speranță, pace" },
+];
 
 const laureati = diplome
   .filter(d => d.autor.trim() && d.titlu.trim())
@@ -331,13 +335,7 @@ function CondeiPage() {
   </li>
 ))}
                 </ul>
-                {laureati.length > 1 && (
-                  <small>
-                    {en
-                      ? "Listed alphabetically, without ranking."
-                      : "În ordine alfabetică, fără ierarhizare."}
-                  </small>
-                )}
+                
               </section>
             ) : closed ? (
               <div id="rezultate" style={{ scrollMarginTop: "8rem" }}>
